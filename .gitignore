@@ -1,0 +1,55 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and runtime files
+*.log
+*.pid
+.runtime/
+
+# Temporary files and backups
+*.bak
+*.swp
+*.tmp
+*~
+
+# Temporary manual testing scripts
+/backend/test_*.py
+/backend/fix_test_accounts.py
+/backend/reset_developer_password.py
+/backend/reset_manager_password.py
+
+# Database backups
+*.dump
+*.backup
